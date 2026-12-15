@@ -221,6 +221,6 @@ online-iforest-final/
 ├── figures/                              # 報告使用之實驗圖表
 ├── Online Isolation Forest.pptx          # 期末報告投影片
 ├── DM_Group_15_實作心得報告.pdf           # 期末實作心得報告（5 頁正式版）
-├── DM_Group_15.zip                       # Moodle 繳交用壓縮檔（含 PPTX 與 PDF）
+├── DM_Group_15.zip                       # Moodle 繳交用壓縮檔（內含 DM_Group_15_投影片.pptx 與 DM_Group_15_實作心得報告.pdf）
 └── requirements.txt                      # Python 鎖定套件版本
 ```
